@@ -1,0 +1,22 @@
+# Twitter Spaces Voice Bot
+
+# Audio/Streaming
+twspace-dl>=2024.7.0
+ffmpeg-python>=0.2.0
+
+# Speech-to-Text
+deepgram-sdk>=5.0.0
+
+# Text-to-Speech
+elevenlabs>=2.0.0
+
+# LLM
+anthropic>=0.45.0
+
+# Async/HTTP
+aiohttp>=3.9.0
+httpx>=0.27.0
+
+# Browser automation (optional, for speaker mode)
+# Note: Also need Node.js with puppeteer installed
+# npm install puppeteer
